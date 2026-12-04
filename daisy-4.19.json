@@ -6,22 +6,11 @@
       "device": "vendor/msm8953-perf_defconfig vendor/mi8953-ab.config"
     },
     "withKernelSU": false,
-    "toolchains": [
-        {
-        "repo": "https://android.googlesource.com/platform/prebuilts/gas/linux-x86",
-        "branch": "master",
-        "name": "gas"
-      },
-      {
-        "repo": "https://gitlab.com/ThankYouMario/android_prebuilts_clang-standalone/",
-        "branch": "11",
-        "name": "clang"
-      }
-    ],
+    "toolchains": [],
     "params": {
       "ARCH": "arm64",
       "SUBARCH": "arm64",
-      "HEADER_ARCH": "arm64"
+      "HEADER_ARCH": "arm64",
       "LLVM": "1"
     }
   }
