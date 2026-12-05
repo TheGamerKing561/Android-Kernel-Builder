@@ -3,7 +3,7 @@
       "name": "daisy-4.19",
       "repo": "https://github.com/imren0x/msm-4.19",
       "branch": "mi8953/cip137",
-      "device": "vendor/msm8953-perf_defconfig vendor/mi8953-ab.config"
+      "device": "vendor/msm8953-perf_defconfig vendor/mi8953.config"
     },
     "withKernelSU": false,
     "toolchains": [],
