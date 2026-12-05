@@ -1,4 +1,6 @@
-[  {
+
+[
+  {
     "kernelSource": {
       "name": "daisy-4.19",
       "repo": "https://github.com/imren0x/msm-4.19",
@@ -6,12 +8,28 @@
       "device": "vendor/msm8953-perf_defconfig vendor/mi8953.config"
     },
     "withKernelSU": false,
-    "toolchains": [],
+    "toolchains": [
+      {
+        "repo": "https://android.googlesource.com/platform/prebuilts/clang/host/linux-x86",
+        "branch": "refs/tags/android-16.0.0_r4",
+        "name": "clang"
+      }
+    ],
     "params": {
       "ARCH": "arm64",
       "SUBARCH": "arm64",
       "HEADER_ARCH": "arm64",
-      "LLVM": "1"
+      "LLVM": "1",
+      "LLVM_IAS": "1",
+      "CC": "clang",
+      "LD": "ld.lld",
+      "AR": "llvm-ar",
+      "NM": "llvm-nm",
+      "OBJCOPY": "llvm-objcopy",
+      "OBJDUMP": "llvm-objdump",
+      "STRIP": "llvm-strip",
+      "CLANG_TRIPLE": "aarch64-linux-gnu-",
+      "CROSS_COMPILE": "aarch64-linux-gnu-"
     }
   }
 ]
