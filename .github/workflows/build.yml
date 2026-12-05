@@ -67,7 +67,7 @@ jobs:
       kernelName: ${{ matrix.repos.kernelSource.name }}
       kernelRepo: ${{ matrix.repos.kernelSource.repo }}
       kernelBranch: ${{ matrix.repos.kernelSource.branch }}
-      kernelDevice: ${{ matrix.repos.kernelSource.device }}
+      kernelDevice: ${{ matrix.repos.kernelSource.name }}
 
       DEFCONFIG_NAME: ${{ matrix.repos.kernelSource.device }}
 
