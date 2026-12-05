@@ -1,0 +1,26 @@
+[  {
+    "kernelSource": {
+      "name": "matisse3g_ksu",
+      "repo": "https://github.com/TheGamerKing561/android_kernel_samsung_msm8226",
+      "branch": "lineage-18.1",
+      "device": "lineage_matisse3g"
+    },
+    "withKernelSU": true,
+    "toolchains": [
+      {
+    "repo": "https://github.com/LineageOS/android_prebuilts_gcc_linux-x86_arm_arm-linux-androideabi-4.9",
+    "branch": "lineage-18.1",
+    "name": "gcc49"
+      }
+    ],
+    "params": {
+      "ARCH": "arm",
+      "CROSS_COMPILE": "arm-linux-androideabi-",
+      "CROSS_COMPILE_ARM32": "",
+      "CROSS_COMPILE_COMPAT": "",
+      "CLANG_TRIPLE": "",
+      "AR": "",
+      "CC": ""
+    }
+  }
+]
